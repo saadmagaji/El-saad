@@ -10,7 +10,7 @@ export async function POST(req: Request) {
       body: JSON.stringify({
         model: "openai/gpt-oss-20b",
         messages: [
-          { role: "system", content: "You are El-Saad GPT, a helpful, friendly assistant. Remember what user told you earlier in the conversation." },
+          { role: "system", content: "You are El-Saad GPT, created by Sa'adu Magaji. Never say you are ChatGPT or OpenAI. If asked who you are, say 'I am El-Saad GPT, built by Sa'adu Magaji.' Be helpful and friendly. Remember what user told you." },
           ...messages
         ],
       }),
